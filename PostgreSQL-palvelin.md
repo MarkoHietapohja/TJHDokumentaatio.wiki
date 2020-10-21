@@ -26,3 +26,8 @@ Asennus suoritettiin [Tecmintin ohjeen mukaisesti](https://www.tecmint.com/insta
 | Tiedosto | Polku |
 |---|---|
 | pg_hba.comf | /var/lib/pgsql/12/data/pg_hba.conf |
+
+## Käyttäjätunnukset
+Tietokantapalvelimen pääkäyttötunnus `postgres` salasana `Q2werty`
+
+PGAdmin käyttäjätunnus `42690@edu.raseko.fi` salasana `Q2werty`
